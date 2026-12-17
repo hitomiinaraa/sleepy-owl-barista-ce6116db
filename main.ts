@@ -1,4 +1,5 @@
 // Brewed to Perfection: a tiny sleepy owl barista pours its first latte art.
+// Revision pass: comment only, rendering unchanged.
 // The whole picture is painted by hand-rolled shape routines onto a 2x
 // supersampled canvas, then averaged down to 1024x1024 and encoded as PNG
 // with node:zlib. No images, no libraries, no randomness without a seed:
